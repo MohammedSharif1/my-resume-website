@@ -1,0 +1,83 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; 
+    color: #444; 
+    margin: 0;
+    padding: 15px;
+    
+}
+
+p, li {
+    margin-bottom: 20px; 
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+a {
+    color: #2980b9; 
+    text-decoration: none; 
+    }
+
+a:hover {
+    color: green; 
+}
+
+header, section, footer {
+    background: #ffffff;
+    padding: 25px; 
+    margin-bottom: 20px;
+    border-radius: 10px; /* op*/
+    border-top: 4px solid #2980b9; /* op*/
+}
+
+.top-nav {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center; /* Centers the links */
+    gap: 25px; /* Adds space between the links */
+    border-top: 1px solid #ddd; /* Adds a nice separator line above the nav */
+    padding-top: 15px;
+}
+
+.top-nav a {
+    font-weight: bold;
+}
+
+img {
+    max-width: 150px;
+    border-radius: 8px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+@media (min-width: 576px) {
+    body { 
+        padding: 25px; 
+    }
+    header, footer { 
+        text-align: center; 
+    }
+}
+
+@media (min-width: 768px) {
+    main {
+        display: flex;
+        gap: 25px; /* Increased the gap slightly */
+    }
+    section { 
+        flex: 1; 
+    }
+}
+
+@media (min-width: 992px) {
+    body {
+        max-width: 900px; 
+        margin: 0 auto; 
+    }
+}
